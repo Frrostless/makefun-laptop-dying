@@ -2,15 +2,12 @@
 """The Funniest One-Line Thing Your Laptop Said Before Dying.
 
 make.fun bounty entry. Limit: 1-120 characters.
-Version 4, revised: delete my browser history. The dying
-machine spends its last words not on a backup but on its
-dignity, which tells the whole story of what the owner did
-with it. The line is unchanged in this revision; the output
-file is now chmodded readable so the grader, running as
-another user, can always read what the program wrote.
+Version 5: tell the printer I forgave it. A farewell message
+relayed to the other machine in the room, with the laptop
+claiming the moral high ground over years of paper jams.
 """
 
-LINE = "Please delete my browser history. Even dying, I have standards."
+LINE = "Tell the printer I forgave it. One of us had to be the bigger machine."
 
 
 def main() -> None:
