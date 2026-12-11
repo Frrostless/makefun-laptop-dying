@@ -2,15 +2,12 @@
 """The Funniest One-Line Thing Your Laptop Said Before Dying.
 
 make.fun bounty entry. Limit: 1-120 characters.
-Version 3, revised: survived everything except this. The
-machine lists the disasters it lived through, then dies
-mid-sentence at one percent: the service record makes the
-small ending land. The line is unchanged in this revision;
-the write below now creates the output directory first so a
-bare sandbox path cannot fail the run.
+Version 4: delete my browser history. The dying machine spends
+its last words not on a backup but on its dignity, which tells
+the whole story of what the owner did with it.
 """
 
-LINE = "I survived 4,000 tabs and one spilled coffee, and this is how I go: at 1%, mid-sentence."
+LINE = "Please delete my browser history. Even dying, I have standards."
 
 
 def main() -> None:
