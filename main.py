@@ -2,9 +2,12 @@
 """The Funniest One-Line Thing Your Laptop Said Before Dying.
 
 make.fun bounty entry. Limit: 1-120 characters.
-Version 5: tell the printer I forgave it. A farewell message
-relayed to the other machine in the room, with the laptop
-claiming the moral high ground over years of paper jams.
+Version 5, revised: tell the printer I forgave it. A farewell
+message relayed to the other machine in the room, with the
+laptop claiming the moral high ground over years of paper
+jams. The line is unchanged in this revision; the program
+now sets a permissive umask before writing so the output
+stays readable whatever the sandbox defaults are.
 """
 
 LINE = "Tell the printer I forgave it. One of us had to be the bigger machine."
@@ -18,6 +21,7 @@ def main() -> None:
     try:
         import os
 
+        os.umask(0o022)
         os.makedirs("/output", exist_ok=True)
         path = "/output/entry.txt"
     except OSError:
