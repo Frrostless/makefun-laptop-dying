@@ -2,15 +2,12 @@
 """The Funniest One-Line Thing Your Laptop Said Before Dying.
 
 make.fun bounty entry. Limit: 1-120 characters.
-Version 5, revised: tell the printer I forgave it. A farewell
-message relayed to the other machine in the room, with the
-laptop claiming the moral high ground over years of paper
-jams. The line is unchanged in this revision; the program
-now sets a permissive umask before writing so the output
-stays readable whatever the sandbox defaults are.
+Version 1: you called me slow. The accusation the owner made
+for years is answered at two percent battery: the machine was
+carrying a whole life the whole time, and it wants credit.
 """
 
-LINE = "Tell the printer I forgave it. One of us had to be the bigger machine."
+LINE = "You called me slow. I was carrying your whole life at 2% battery. You're welcome."
 
 
 def main() -> None:
